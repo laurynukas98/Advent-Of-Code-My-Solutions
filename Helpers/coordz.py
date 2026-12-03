@@ -7,6 +7,10 @@ class Coord:
         self.x = x
         self.y = y
 
+    #TODO check if this shit doesn't break old stuff nyeh
+    def __eq__(self, o):
+        return (self.x, self.y) == (o.x, o.y)
+
     def transform(self, x: int, y: int):
         return Coord(self.x + x, self.y + y)
 
